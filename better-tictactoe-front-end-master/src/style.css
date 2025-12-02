@@ -1,0 +1,65 @@
+/* Centra tutto il contenuto nella pagina */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #6666;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Contenitore del form */
+.form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    box-shadow: 0px 4px 18px rgba(0, 0, 0, 0.15);
+    border: 2px solid #e0e0e0;
+}
+
+/* Stile input */
+.form-container input,
+.form-container select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+/* Hover input */
+.form-container input:focus,
+.form-container select:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 4px rgba(74, 144, 226, 0.5);
+}
+
+/* Pulsante */
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background: #4a90e2;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-container button:hover {
+    background: #357abd;
+}
+
+/* Titoli */
+.form-container h1, h2, label {
+    text-align: right;
+}
+
+
